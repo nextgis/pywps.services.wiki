@@ -45,16 +45,31 @@ url: http://176.9.38.120/wps/simple/lines2polygones/book
 1. lines - url по которому доступен geojson с линиями  
 2. points- url по которому доступен geojson с точками  
 
+_Пример:_  
+`http://176.9.38.120/wps/simple/lines2polygones/book?lines=http://alisovenko.nextgis.com/api/resource/2364/geojson&points=http://alisovenko.nextgis.com/api/resource/2364/geojson`  
+_данный URL можно скопировать непосредственно в адресную строку браузера_   
+
 Успешный ответ:  
 data - **uuid** запроса, по которому можно узнать о состоянии задачи  
+
+_Пример:_ 
+`{"type":"success", "data":"57cdccbc-28cc-11e7-8b08-00163e5cdd44"}`  
+_57cdccbc-28cc-11e7-8b08-00163e5cdd44 - uuid запроса, который будет использоваться для проверки результата_     
 
 ### Получение результатов
 url: http://176.9.38.120/wps/simple/check_result  
 Выполнить запрос с параметрами:
 1. uuid    
 
+_Пример:_  
+`http://176.9.38.120/wps/simple/check_result?uuid=57cdccbc-28cc-11e7-8b08-00163e5cdd44`  
+_данный URL можно скопировать непосредственно в адресную строку браузера_  
+
 Успешный ответ:  
 data - url на скачивание архива с полигонами  
+
+_Пример:_   
+`{"type":"success", "data":"http://176.9.38.120/wps/outputs/polygonesF9sJeD.zip"}`
 
 ## Получение значения по растру
 ### Заказ расчетов
