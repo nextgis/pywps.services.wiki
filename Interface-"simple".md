@@ -44,9 +44,11 @@ url: http://176.9.38.120/wps/simple/lines2polygones/book
 Выполнить запрос с параметрами: 
 1. lines - url по которому доступен geojson с линиями  
 2. points- url по которому доступен geojson с точками  
+3. year - число, год. Для построения полигонов будут выбраны только те точки и линии которые удовлетворяют условию
+`UpperDat > year > LwDate `
 
 _Пример:_  
-`http://176.9.38.120/wps/simple/lines2polygones/book?lines=http://alisovenko.nextgis.com/api/resource/2364/geojson&points=http://alisovenko.nextgis.com/api/resource/2364/geojson`  
+`http://176.9.38.120/wps/simple/lines2polygones/book?lines=http://alisovenko.nextgis.com/api/resource/2364/geojson&points=http://alisovenko.nextgis.com/api/resource/2364/geojson&year=1900`  
 _данный URL можно скопировать непосредственно в адресную строку браузера_   
 
 Успешный ответ:  
