@@ -38,6 +38,8 @@ url: http://176.9.38.120/wps/simple/check_result
 Успешный ответ:  
 data - url на скачивание архива с изолиниями  
 
+**пример:**  http://176.9.38.120/wps/isoline/index.html
+
 ## Генерация полигонов по линиям и точкам
 ### Заказ расчетов
 url: http://176.9.38.120/wps/simple/lines2polygones/book  
